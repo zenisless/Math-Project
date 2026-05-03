@@ -1,12 +1,68 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap");
 
 body {
-	font-family: "Roboto", Arial, Helvetica, sans-serif;
+	font-family: verdana;
 	margin: 0;
-	background: #111;
+	background: linear-gradient(black, rgb(127, 0, 255));
 	display: flex;
 	flex-direction: column;
 	min-height: 100vh;
+}
+
+.top-container {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	padding: 20px;
+	gap: 30px;
+	background: rgba(0, 0, 0, 0.3);
+	border-bottom: 2px solid rgb(127, 0, 255);
+}
+
+.logo-wrapper-top {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-shrink: 0;
+}
+
+.logo-top {
+	width: 100px;
+	height: 100px;
+	text-decoration: none;
+}
+
+.desc-top {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	flex-direction: column;
+	align-items: center;
+}
+
+.desc-text {
+	color: rgba(253, 253, 253, 0.8);
+	text-align: center;
+	margin: 0;
+	font-size: 14px;
+	max-width: 600px;
+	padding: 0 20px;
+}
+
+h1 {
+	color: white;
+	font-size: 24px;
+	margin: 0;
+	text-align: center;
+	justify-content: center;
+	margin-top: 10em;
+	margin-bottom: 1em;
+}
+
+.search-form-top {
+	display: flex;
+	justify-content: center;
+	width: 100%;
 }
 
 .fa-magnifying-glass {
@@ -21,21 +77,63 @@ body {
 .header-center {
 	align-items: center;
 	flex-direction: column;
-	margin-top: 10%;
 }
 
 .left-margin {
 	margin: 0px 16px;
 }
 
+.center-pp {
+	margin: 0;
+}
+
 #uv-frame {
 	border: none;
-	position: absolute;
-	top: 0;
+	position: fixed;
+	top: 140px;
 	left: 0;
-	width: 100vw;
-	height: 100vh;
+	width: 100%;
+	height: calc(100vh - 140px);
 	background-color: #111;
+	z-index: 1;
+}
+
+.extraButtons {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+	text-shadow: 0 0 30px #ffffff, 0 0 60px #ffffff;
+	right: 1em;
+	top: -1em;
+}
+
+.extraButtons a {
+	background-color: #363636;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.extraButtons a.Activated {
+	background-color: lime;
+  font-weight: bold;
+  border-radius: 50px;
+}
+
+.extraButtons a:not(.Activated) {
+	transition: all 1000ms ease;
+}
+
+.extraButtons a:hover:not(.Activated) {
+	color: #0d0d0d;
+  border-radius: 50px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transform: scale(1.1);
 }
 
 #uv-error {
@@ -70,8 +168,7 @@ body {
 }
 
 .logo {
-	width: 150px;
-	height: 150px;
+	display: none;
 }
 
 .logo-wrapper .text {
@@ -119,6 +216,7 @@ footer a:hover {
 .desc p {
 	width: 560px;
 	color: rgba(253, 253, 253, 0.514);
+	margin: 0;
 }
 
 #uv-address {
@@ -126,21 +224,21 @@ footer a:hover {
 	font-family: inherit;
 	padding: 0px 17px;
 	height: 48px;
-	border: 1px solid rgb(255, 255, 255, 0.2);
 	color: var(--text-color);
-	border-radius: 3px;
+	border-radius: 20px;
+	background: linear-gradient(to right, #000, rgb(127, 0, 255));
 	outline: none;
 	width: 350px;
-	margin-top: 5px;
-	border-radius: 50px;
-	color: #fff;
-	transition: border-radius 0.1s;
+	color: rgb(100, 149, 237);
+	text-align: center;
+	border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-#uv-address:focus {
-	border: 1px solid rgba(253, 253, 253, 0.514);
-	border-radius: 6px;
+#uv-address::placeholder {
+	color: rgb(100, 149, 237);
+	opacity: 0.7;
 }
+
 
 .credit {
 	border-radius: 10px;
