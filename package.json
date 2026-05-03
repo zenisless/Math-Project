@@ -1,7 +1,7 @@
 {
-	"name": "uv-app",
+	"name": "ixl-math",
 	"version": "1.0.0",
-	"description": "Ultraviolet instance",
+	"description": "Ixl Math",
 	"type": "module",
 	"engines": {
 		"node": ">=24.0.0"
